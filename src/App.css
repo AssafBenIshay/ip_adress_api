@@ -136,3 +136,98 @@ h2 {
   height: 520px;
   width: 1440px;
 }
+
+@media (width < 450px) {
+  .app {
+    width: 375px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background-image: url('./assets/pattern-bg-mobile.png')
+  }
+
+  h1 {
+    color: white;
+    font-size: 22px;
+  }
+
+  .search-bar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 58px;
+    width: 325px;
+    border: 0.5px solid white;
+    border-radius: 14px;
+    overflow: hidden;
+    background-color: white;
+    outline: none;
+    border: none;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.15);
+
+  }
+
+  .so-div {
+    width: 325px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 15px;
+    margin-top: 24px;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.15);
+    z-index: 1;
+  }
+
+  .output {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    border-inline-end-style: solid;
+    border: 25px outset transparent;
+    border-bottom: inset 0.5px var(--Gray400);
+    padding-bottom: 10px;
+  }
+
+  .last {
+    border-right: 35px solid transparent;
+
+  }
+
+  p {
+    color: var(--Gray400);
+    font-size: 12px;
+    letter-spacing: 0.7px;
+    line-height: 0.25;
+  }
+
+  h2 {
+    font-size: 20px;
+    margin-top: 10px;
+  }
+
+  .map {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: 0;
+    z-index: 0;
+  }
+
+  .leaflet-container {
+    height: 530px;
+    width: 375px;
+  }
+
+
+
+}

@@ -36,29 +36,18 @@ function App() {
     }
     async function fetchIPData(endPointMe) {
       try {
-        // Create a Request object
         const request = new Request(endPointMe, {
           method: 'GET',
           headers: {
             'Accept': 'application/json',
           },
         });
-
-        // Fetch the data using the Request object
         const response = await fetch(request);
-
-        // Check if the response is OK
         if (!response.ok) {
           throw new Error(`HTTP error! Status: ${response.status}`);
         }
-
-        // Parse the response
         const data = await response.json();
-
-        // Store the data in state
         setLocationData(data);
-        console.log("location data :", { data });
-
       } catch (err) {
         setError(err.message);
       }
